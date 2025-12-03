@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/template.css">
+    <link rel="stylesheet" href="../css/report2.css">
+    <link rel="icon" type="image/x-icon" href="../Images/ECH.png">
+    <title>template</title>
+    <script src="../js/logout.js" defer></script>
+    <script src="../js/username.js" defer></script>
+  </head>
+  <body>
+    <div class="page">
+      <div class="header">
+        <div class="options">
+          <a href="../buypage/gridbuy.php" style="text-decoration: none;">
+            <div class="headerButton">
+              <span class="buttonContent">Buy</span>
+            </div>
+          </a>
+          <a href="../rent/rent.php" style="text-decoration: none;">
+            <div class="headerButton">
+              <span class="buttonContent">Rent</span>
+            </div>
+          </a>
+          <a href="../sellpage/sellpage.php" style="text-decoration: none;">
+            <div class="headerButton">
+              <span class="buttonContent">Sell</span>
+            </div>
+          </a>
+        </div>
+        <a href="../home/home.html" class="logo-button">
+          <img src="../Images/ECH.png" alt="Logo" class="logo-image">
+        </a>
+        <div class="options">
+          <a href="../calculators/calculators.html" style="text-decoration: none;">
+            <div class="headerButton">
+              <span class="buttonContent">Calculators</span>
+            </div>
+          </a>
+          <a href="../savedprops/savedprops.php" style="text-decoration: none;">
+            <div class="headerButton">
+              <span class="buttonContent">Saved Properties</span>
+            </div>
+          </a>
+          <a href="../agents/agentlist.php" style="text-decoration: none;">
+            <div class="headerButton">
+              <span class="buttonContent">Agents</span>
+            </div>
+          </a>
+          <div class="signout">
+            <!-- Sign In button -->
+            <a href="../signin/signin.php" id="sign-in-btn" style="display: none;">
+                <div class="headerButton">
+                    <span class="buttonContent">Sign In</span>
+                </div>
+            </a>
+            <!-- Log Out button -->
+            <button id="log-out-btn" onclick="logout()" style="display: none;" class="headerButton">Log Out</button>
+          </div>
+          <span id="user-name"></span>
+        </div>
+      </div>
+      <div class="Content">
+        <ol>
+            <li>Website is created.</li>
+            <li>Site includes a header.</li>
+            <li>Site has the following pages, home, buy, rent, sell, calculators, Saved Properties, Agents, Sign in, About us, Contact us, and FAQ, in all 11 pages.</li>
+            <li>Our site has navigation links in the header, as well as in the footer.</li>
+            <li>We have implemented support for smaller layouts.</li>
+            <li>The site maintains a coherent style across all pages by using the same header, content, footer, organization of content.</li>
+            <li>The site does include images, as well as alt attributes that describes the content to the user</li>
+            <li>Each page declares it's favicon</li>
+            <li>Each page is organized with each html file in their own folder, all of the css is in a css folder, and javascript in a javascript folder.</li>
+            <li>Calculators uses chart.js library to make the graphs, used geocoding, mapsjavascript, api for buy and rent pages.</li>
+            <li>All files are entirely lowercase.</li>
+            <li>Content is neatly aligned for all pages.</li>
+            <li>Site includes two different font faces.</li>
+            <li>Site includes four webpages that inlcude form input to submit data.</li>
+            <li>
+                Site includes external links to x and facebook, these in practice would link to the webpage of the practice, 
+                these links also open a new tab instead of opening in the same page.
+            </li>
+            <li>Source code does not inlcude conventional and consistent formatting.</li>
+            <li>FAQ page uses javascript to animate the questions in an accordian style.</li>
+            <li>Site uses MySQL for storing and retrieving data.</li>
+            <li>Site does have functionality for saving properties to look at later based on user</li>
+            <li>
+                Comments have been addressed:
+                <ul>
+                    <li>Not all buttons work. - All of the button work.</li>
+                    <li>Home page baren. - Home page now has cards for each webpage, explaining their importance.</li>
+                    <li>Footer cuts off map on buy page. - Footer no longer cuts off the map</li>
+                    <li>Not all calculators work. - All calculators now work display some output, and display a graph.</li>
+                    <li>No Way to access the "Saved Properties" page or "Agents" Page or "Contact Us" page. - You can now access these pages</li>
+                    <li>Agents page blue doesn't match beige color. - </li>
+                    <li>Agents page details/contact/phone # spill out of cards. - agents no longer spill out of the cards.</li>
+                </ul>
+            </li>
+        </ol>
+        <div class="report">
+          <h1>Report: </h1>
+          <span>
+            After the presentation, 
+            - Gavin Added media queries for three distinct layouts for the header, Home page, Calculators, and FAQ Page
+            - Kevin Added a Feature to buy that will switch the prompt from listing price to rent/month when the listing type is "for rent". They also did this for the rent page to reflect the buy page.
+            - Jarett Added ability to delete saved properties, added media queries for their page, and fixed border issues with their pages.
+            - Kyler Made their code more readable, spent time making their page look better.
+          </span>
+        </div>
+      </div>
+      <div class="Footer">
+        <div class="Footer_links">
+          <ul class="Footer_list">
+            <li class="list-format"><a href="../buypage/gridbuy.php">Buy</a></li>
+            <li class="list-format"><a href="../rent/rent.php">Rent</a></li>
+            <li class="list-format"><a href="../sellpage/sellpage.php">Sell</a></li>
+            <li class="list-format"><a href="../aboutus/aboutus.html">About us</a></li>
+            <li class="list-format"><a href="../contactus/contactus.html">Contact Us</a></li>
+            <li class="list-format"><a href="../agents/agentlist.php">Our Agents</a></li>
+            <li class="list-format"><a href="../calculators/calculators.html">Calculators</a></li>
+            <li class="list-format"><a href="../savedprops/savedprops.php">Saved Properties</a></li>
+            <!--In actual implementation these will link to the specific socials pages e.g. x.com/EAC-->
+            <li class="list-format"><a href="https://x.com" target="_blank">X</a></li>
+            <li class="list-format"><a href="https://facebook.com" target="_blank">Facebook</a></li>
+            <li class="list-format"><a href="../faq/faqpage.html">FAQ</a></li>
+          </ul>
+        </div>
+      </div>
+  </div>
+  </body>

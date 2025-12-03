@@ -1,0 +1,7 @@
+This is an import file that you can use to set up your XAMPP server.
+
+1.  Start up XAMPP with both the Apache server and MySQL server running. 
+2.  Open up a browser window and type http://localhost/phpmyadmin/
+3.  Create a new database named realestatelistings
+4.  Select this database and select import
+5.  Import the table you would like to add to your database

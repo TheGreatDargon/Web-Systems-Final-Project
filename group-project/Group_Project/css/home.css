@@ -1,0 +1,146 @@
+.Content {
+	grid-area: main;
+  	background-color: #5da399;
+  	min-height: 0;
+	height: auto;
+  	overflow: visible;
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	grid-template-rows: repeat(2, 1fr);
+	justify-content: space-evenly;
+  	justify-items: center;
+  	align-content: space-evenly;
+  	align-items: center;
+	gap: 15px;
+}
+a {
+	text-decoration: none;
+	color: inherit;
+}
+.card {
+	display: flex;
+	align-items: center;
+	flex-direction: column;
+	border: 1px solid black;
+	border-radius: 1em;
+	height: 400px;
+	width: 400px;
+	overflow: hidden;
+}
+.card img {
+	height: 250px;
+	width: auto;
+}
+.card:hover {
+	box-shadow: 0 8px 16px 0 rgba(0,0,0,0.2);
+}
+.container {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	color: aliceblue;
+	padding: 2px 16px;
+	border-top: 1px solid black;
+}
+.container h2 {
+	text-align: center;
+}
+
+/*Child of content*/
+.search {
+	display: flex;
+	flex-direction: column;
+}
+
+/*Child of search*/
+.selection {
+	display: flex;
+	justify-content: start;
+	align-items: flex-end;
+}
+/*Child of selection*/
+/*
+When clicked will depress until another is clicked
+This will also filter results for only properties that are being sold or rented out (buy or rent)
+*/
+.Buy_button,
+.Rent_button {
+	border: 1px solid black;
+	background-color: #42858C;
+	color: aliceblue;
+	height: 50px;
+	width: 100px;
+	margin-top: 10pt;
+	border-radius: 5pt 5pt 0 0;
+	cursor: pointer;
+}
+
+/*Child of search*/
+.search_box {
+	display: flex;
+	align-items: flex-end;
+}
+/*Child of search_box*/
+.search_property p {
+	display: flex;
+	align-items: flex-end;
+	width: 100%;
+	color: aliceblue;
+	font-size: 32px;
+	font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+/*Child of search_property*/
+#search_field {
+	font-size: 40px;
+	background-color: grey;
+	box-shadow: 0 4px 8px 0 gray;
+	transition: 0.3s;
+	border-radius: 5pt 0 0 5pt;
+	width: 400px;
+	min-width: 400px;
+}
+/*Child of search_box*/
+.Search_button {
+	background-color: #007bff;
+	border-radius: 0 5pt 5pt 0;
+	height: 50px;
+	padding: 10px 20px;
+	font-size: 20px;
+	cursor: pointer;
+}
+/*Child of search_box*/
+.search_button:hover {
+	background-color: blue;
+	transition: 0.3s ease;
+}
+/*Child of Content*/
+.Saved_Properties {
+	display: flex;
+	flex-direction: column;
+}
+/*Child of saved_properties*/
+#quick_view {
+	width: 100%;
+	height: auto;
+}
+/*Child of Saved_Properties*/
+.Saved_Properties_cards {
+	display: flex;
+	flex-direction: row;
+	justify-content: center;
+}
+/* ### General Media Queries ### */
+
+/* Small Screens (e.g., mobile phones in portrait mode) */
+@media (max-width: 641px) {
+    .Content {
+		grid-template-columns: repeat(1, 1fr);
+	}
+}
+
+/* Medium Screens (e.g., tablets and mobile phones in landscape mode) */
+@media (min-width: 642px) and (max-width: 1008px) {
+    .Content {
+		grid-template-columns: repeat(2, 1fr);
+	}
+}

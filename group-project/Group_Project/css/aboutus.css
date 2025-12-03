@@ -1,0 +1,213 @@
+* {
+	margin: 0;
+	padding: 0;
+}
+
+.page {
+	display: grid;
+	grid-template-rows: auto 1fr auto;
+	grid-template-areas: 
+	"header"
+	"main"
+	"footer";
+	min-height: 100vh;
+}
+
+.Content {
+	grid-area: main;
+  	display: flex;
+	flex-direction: column;
+  	justify-content: center;
+  	align-items: center;
+  	background-color: #5da399;
+  	min-height: 0;
+  	overflow: visible;
+}
+
+/*Child of content*/
+.search {
+	display: flex;
+	flex-direction: column;
+}
+
+/*Child of search*/
+.selection {
+	display: flex;
+	justify-content: start;
+	align-items: flex-end;
+}
+/*Child of selection*/
+/*
+When clicked will depress until another is clicked
+This will also filter results for only properties that are being sold or rented out (buy or rent)
+*/
+.Buy_button,
+.Rent_button {
+	border: 1px solid black;
+	background-color: #42858C;
+	color: aliceblue;
+	height: 50px;
+	width: 100px;
+	margin-top: 10pt;
+	border-radius: 5pt 5pt 0 0;
+	cursor: pointer;
+}
+
+/*Child of search*/
+.search_box {
+	display: flex;
+	align-items: flex-end;
+}
+/*Child of search_box*/
+.search_property p {
+	display: flex;
+	align-items: flex-end;
+	width: 100%;
+	color: aliceblue;
+	font-size: 32px;
+	font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+/*Child of search_property*/
+#search_field {
+	font-size: 40px;
+	background-color: grey;
+	box-shadow: 0 4px 8px 0 gray;
+	transition: 0.3s;
+	border-radius: 5pt 0 0 5pt;
+	width: 400px;
+	min-width: 400px;
+}
+/*Child of search_box*/
+.Search_button {
+	background-color: #007bff;
+	border-radius: 0 5pt 5pt 0;
+	height: 50px;
+	padding: 10px 20px;
+	font-size: 20px;
+	cursor: pointer;
+}
+/*Child of search_box*/
+.search_button:hover {
+	background-color: blue;
+	transition: 0.3s ease;
+}
+/*Child of Content*/
+.Saved_Properties {
+	display: flex;
+	flex-direction: column;
+}
+/*Child of saved_properties*/
+#quick_view {
+	width: 100%;
+	height: auto;
+}
+/*Child of Saved_Properties*/
+.Saved_Properties_cards {
+	display: flex;
+	flex-direction: row;
+	justify-content: center;
+}
+/*Child of Saved_Properties_cards*/
+.card {
+	box-shadow: 0 4px 8px 0 gray;
+	transition: 0.3s;
+	border-radius: 5px;
+	height: 400px;
+	width: 200px;
+	margin: 20px;
+	cursor: pointer;
+}
+/*Child of Saved_Properties_cards*/
+.card img {
+	border-radius: 5px 5px 0 0;
+}
+/*Child of Saved_Propties_cards*/
+.card:hover {
+	box-shadow: 0 8px 16px 0 rgba(0, 0, 0, 0.2);
+}
+/*Child of card*/
+.container {
+	padding: 2px 16px;
+}
+/*Footer CSS*/
+.Footer {
+	grid-area: footer;
+  	background-color: #35393C;
+  	color: aliceblue;
+  	width: 100%;
+  	height: 20vh;
+
+    .Footer_links {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        list-style: none;
+        width: 100vw;
+        height: 100%;
+        font-size: large;
+    }
+    .Footer_list {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        list-style: none;
+    }
+
+    .list-format{
+        text-align: left;
+        list-style-type: none;
+        margin-left: 4pt;
+        margin-right: 4pt;
+    }
+
+    .list-format:first-child{
+        color: rgb(255, 255, 255);
+        font-size: large;
+    }
+
+    /* Default link styling */
+    a {
+        color: rgb(108, 108, 110); /* Set the text color */
+        text-decoration: none; /* Remove underline */
+        font-weight: normal; /* Normal font weight */
+    }
+
+    /* Hover effect: when the user hovers over the link */
+    a:hover {
+        color: rgb(255, 255, 255); /* Change the color when hovered */
+    }
+}
+
+.padding{   /*just making sure that there is enough space inside the card*/
+    padding: 12px 12px;
+}
+
+p{
+	font-size: 18px;
+	background-color:#5da399;
+}
+
+h1{
+	text-align: center;
+}
+
+h3{
+	text-align: center;
+}
+
+img{    /*this is just making it so that the top of the images are rounded*/
+    border-radius: 8px;
+	height: 40%;
+	display:block;
+	margin-left: auto;
+	margin-right: auto;
+}
+
+.content {
+	flex: 1 1 auto;
+	background-color: #5da399;
+	width: 100%;
+	height: 100%;
+	padding: 12px;
+}
+

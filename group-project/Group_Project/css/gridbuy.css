@@ -1,0 +1,266 @@
+body {
+    margin: 0;
+}
+
+.backdrop {
+    background-color: #397367;
+}
+
+/* Ensure that the page takes up the full viewport height */
+.page {
+    display: grid;
+    grid-template-rows: auto 1fr 1fr auto; /* Flexible middle section */
+    grid-template-columns: 1fr 3fr; /* Two columns */
+    grid-template-areas:
+    "header header"
+    "left-content right-content"
+    "footer footer";
+    overflow-y: auto;
+    height: 100vh;
+}
+
+.header {
+    position: sticky;
+    top: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #397367;
+    color: aliceblue;
+    border-radius: .5em .5em 0 0;
+    width: 100%;
+    grid-area: header;
+    height: 7vh;
+    z-index: 1000;
+}
+.options {
+    display: flex;
+    align-items: center;
+    height: 100%;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+.headerButton {
+    border: none;
+    background-color: #42858C;
+    border-radius: 5pt;
+    margin-left: 5pt;
+    color: aliceblue;
+    height: 5vh;
+    width: 100px;
+    cursor: pointer;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.headerButton:hover {
+    background-color: #2b6f6f;
+}
+
+.buttonContent {
+    text-align: center;
+}
+
+.logo-button {
+    display: inline-block;
+    margin: 0 auto;
+    transform: translateX(50%);
+    padding: 0;
+    border: none;
+    background: none;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.logo-image {
+    display: block;
+    margin: 0 auto;
+    width: 50px;
+    height: auto;
+}
+#user-name {
+    color: aliceblue;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    align-self: flex-start;
+    text-align: end;
+    margin-left: 10px;
+}
+.signout {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+/* Updated search container to prevent shrinking */
+.search-container {
+    display: flex; /* Enable flexbox */
+    justify-content: flex-start; /* Align content to the left */
+    align-items: center; /* Vertically align items */
+    width: 100%; /* Take full available width */
+    height: 5vh;
+    padding: 0 10px; /* Ensure space on sides */
+}
+
+/* Prevent the search box from shrinking */
+.search-box {
+    font-size: 16px;
+    border: 1px solid #ccc;
+    outline: none;
+    width: 100%; /* Make it take full width of the container */
+    /*max-width: 400px; /* Optional: set a max width to prevent stretching too much */
+    min-width: 200px; /* Ensure it doesn't shrink too much */
+    height: 100%;
+    max-height: 30pt;
+    transition: all 0.3s ease;
+    margin: 0;
+    border-radius: 8pt;
+    flex-shrink: 0; /* Prevent it from shrinking */
+}
+
+.dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.options {
+    display: flex;
+}
+
+/* Ensures .right-section fills the height of the grid area */
+.right-content, .left-content {
+    background-color: #81bbaf;
+    height: 100%; /* Take full height of the parent grid container */
+}
+
+.left-content {
+    grid-area: left-content;
+}
+
+.right-content {
+    grid-area: right-content;
+}
+
+/* Ensure .right-section has full height and no padding/margin */
+.right-section, .left-section {
+    width: 100%;
+    height: 100%; /* Full height of its container */
+}
+
+/* Ensure map container takes full width and height of .right-section */
+.map-container {
+    width: 100%;
+    height: 100%; /* Full height of its parent container */
+}
+
+/* Ensure iframe fills the map container */
+.map-container iframe {
+    width: 100%;
+    height: 85vh; /* Make iframe take full height */
+    border: 0; /* Remove the border */
+    border-bottom-left-radius: 8pt;
+    border-bottom-right-radius: 8pt;
+}
+
+.Footer {
+    grid-area: footer;
+    background-color: #35393C;
+    color: aliceblue;
+    width: 100%;
+    height: 20vh;
+}
+
+.Footer_links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    list-style: none;
+    width: 100vw;
+    height: 100%;
+    font-size: large;
+}
+
+.Footer_list {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    list-style: none;
+}
+
+.list-format {
+    text-align: left;
+    list-style-type: none;
+    margin-left: 4pt;
+    margin-right: 4pt;
+    display: inline;
+}
+
+.list-format:first-child {
+    color: rgb(255, 255, 255);
+    font-size: large;
+}
+
+/* Default link styling */
+a {
+    color: rgb(108, 108, 110); /* Set the text color */
+    text-decoration: none; /* Remove underline */
+    font-weight: normal; /* Normal font weight */
+}
+
+/* Hover effect: when the user hovers over the link */
+a:hover {
+    color: rgb(255, 255, 255); /* Change the color when hovered */
+}
+/* ### General Media Queries ### */
+
+/* Small Screens (e.g., mobile phones in portrait mode) */
+@media (max-width: 641px) {
+    .header {
+        height: 10vh; /* Shrink header for smaller screens */
+    }
+    .headerButton {
+        width: 60px; /* Shrink button width */
+        font-size: 10px; /* Adjust font size for buttons */
+    }
+    .options {
+        width: 100%; /* Ensure the options take up full width */
+        flex-wrap: wrap;
+    }
+    #user-name {
+        font-size: 14px; /* Adjust username font size */
+    }
+    .Footer {
+        height: 15vh; /* Shrink footer height */
+    }
+    .Footer_list {
+        width: 50%;
+        flex-wrap: wrap;
+    }
+}
+
+/* Medium Screens (e.g., tablets and mobile phones in landscape mode) */
+@media (min-width: 642px) and (max-width: 1008px)  {
+    .header {
+        height: 10vh; /* Shrink header for smaller screens */
+    }
+    .headerButton {
+        width: 60px; /* Shrink button width */
+        font-size: 10px; /* Adjust font size for buttons */
+    }
+    .options {
+        width: 40%;
+        flex-wrap: wrap;
+    }
+    #user-name {
+        font-size: 14px; /* Adjust username font size */
+    }
+    .Footer {
+        height: 15vh; /* Shrink footer height */
+    }
+    .Footer_list {
+        width: 50%;
+        flex-wrap: wrap;
+    }
+}

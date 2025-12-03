@@ -1,0 +1,68 @@
+/* Basic styling for form layout */
+.page {
+	display: grid;
+	grid-template-rows: auto 1fr auto;
+	grid-template-areas: 
+	"header"
+	"main"
+	"footer";
+	height: 100%;
+    align-items: stretch;
+}
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+
+.Content {
+	background-color: #5da399;
+	width: 100%;
+	height: auto;
+	overflow: visible;
+	grid-area: main;
+}
+.container {
+    width: 70%;
+    height: auto;
+    margin: 0 auto;
+    padding: 2rem;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+	overflow-y: auto;
+	scrollbar-width: none;
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+}
+
+label {
+    font-weight: bold;
+    margin-top: 10px;
+    display: block;
+}
+
+input[type="text"], input[type="number"], input[type="email"], textarea, select {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0 20px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+textarea {
+    height: 100px;
+    resize: vertical;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+button:hover {
+    background-color: #3a6f7a;
+}

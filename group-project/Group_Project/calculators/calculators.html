@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/template.css">
+    <link rel="stylesheet" href="../css/calculators.css">
+    <link rel="icon" type="image/x-icon" href="../images/ECH.png">
+    <script src="../js/calculators.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js" defer></script>
+    <title>Calculators</title>
+    <script src="../js/logout.js" defer></script>
+    <script src="../js/username.js" defer></script>
+  </head>
+  <body>
+    <div class="page">
+      <div class="header">
+        <div class="options">
+          <a href="../buypage/gridbuy.php" style="text-decoration: none;">
+            <div class="headerButton">
+              <span class="buttonContent">Buy</span>
+            </div>
+          </a>
+          <a href="../rent/rent.php" style="text-decoration: none;">
+            <div class="headerButton">
+              <span class="buttonContent">Rent</span>
+            </div>
+          </a>
+          <a href="../sellpage/sellpage.php" style="text-decoration: none;">
+            <div class="headerButton">
+              <span class="buttonContent">Sell</span>
+            </div>
+          </a>
+        </div>
+        <a href="../home/home.html" class="logo-button">
+          <img src="../Images/ECH.png" alt="Logo" class="logo-image">
+        </a>
+        <div class="options">
+          <a href="../calculators/calculators.html" style="text-decoration: none;">
+            <div class="headerButton">
+              <span class="buttonContent">Calculators</span>
+            </div>
+          </a>
+          <a href="../savedprops/savedprops.php" style="text-decoration: none;">
+            <div class="headerButton">
+              <span class="buttonContent">Saved Properties</span>
+            </div>
+          </a>
+          <a href="../agents/agentlist.php" style="text-decoration: none;">
+            <div class="headerButton">
+              <span class="buttonContent">Agents</span>
+            </div>
+          </a>
+          <div class="signout">
+            <!-- Sign In button -->
+            <a href="../signin/signin.php" id="sign-in-btn" style="display: none;">
+                <div class="headerButton">
+                    <span class="buttonContent">Sign In</span>
+                </div>
+            </a>
+            <!-- Log Out button -->
+            <button id="log-out-btn" onclick="logout()" style="display: none;" class="headerButton">Log Out</button>
+          </div>
+          <span id="user-name"></span>
+        </div>
+      </div>
+      <div class="lCalculator">
+        <template id="Mortgage">
+          <div class="Input_Field">
+            <span>Home Price: &nbsp;</span>
+            <input type="text" name="mH_P" id="mH_P" class="textbox" value="100000">
+          </div>
+          <br>
+          <div class="Input_Field">
+            <span>Down Payment: </span>
+            <input type="text" name="mD_P" id="mD_P" class="textbox" value="20">
+            <select id="mD_P_Options">
+              <option value="Percent">%</option>
+              <option value="Dollar">$</option>
+            </select>
+          </div>
+          <br>
+          <div class="Input_Field">
+            <span>Loan Term: </span>
+            <input type="text" name="mL_T" id="mL_T" class="textbox" value="20">
+            <span>Years</span>
+          </div>
+          <br>
+          <div class="Input_Field">
+            <span>Interest Rate: </span>
+            <input type="text" name="mI_R" id="mI_R" class="textbox" value="6.763">
+          <span>%</span>
+          </div>
+          <br>
+          <button type="button" id="M_Calculate" class="Calculate">Calculate</button>
+        </template>
+        <template id="Loan">
+          <div class="Input_Field">
+            <span>Loan Amount: </span>
+            <input type="text" name="lL_A" id="lL_A" class="textbox" value="10000">
+          </div>
+          <br>
+          <div class="Input_Field">
+            <span>Loan Term: </span>
+            <input type="text" name="lL_T_Y" id="lL_T_Y" class="textbox" value="10">
+            <span>years</span>
+            <input type="text" name="lL_T_M" id="lL_T_M" class="textbox" value="0">
+            <span>months</span>
+          </div>
+          <br>
+          <div class="Input_Field">
+            <span>Interest Rate: </span>
+            <input type="text" name="lI_R" id="lI_R" class="textbox" value="6.783">
+            <span>%</span>
+          </div>
+          <br>
+          <div class="Input_Field">
+            <span>Compound: </span>
+            <input type="text" name="lCompound" id="lCompound" class="textbox" value="1">
+          </div>
+          <br>
+          <div class="Input_Field">
+            <span>Pay Back Period: </span>
+            <input type="text" name="lP_B_P" id="lP_B_P" class="textbox" value="0">
+          </div>
+          <br>
+          <button type="button" id="L_Calculate" class="Calculate">Calculate</button>
+
+        </template>
+        <template id="Affordability">
+          <div class="Input_Field">
+            <span>Annual Income: </span>
+            <input type="text" name="AA_I" id="AA_I" value="100000" class="textbox">
+          </div>
+          <br>
+          <div class="Input_Field">
+            <span>Monthly Debts: </span>
+            <input type="text" name="AM_D" id="AM_D" value="500" class="textbox">
+          </div>
+          <br>
+          <div class="Input_Field">
+            <span>Down Payment:</span>
+            <input type="text" name="AD_P" id="AD_P" value="50000" class="textbox">
+          </div>
+          <br>
+          <div class="Input_Field">
+            <span>Interest Rate:</span>
+            <input type="text" name="AI_R" id="AI_R" value="5" class="textbox">
+            <span>%</span>
+            <span>Annual</span>
+          </div>
+          <br>
+          <div class="Input_Field">
+            <span>Loan Term:</span>
+            <input type="text" name="AL_T" id="AL_T" value="30" class="textbox">
+          </div>
+          <br>
+          <button type="button" id="A_Calculate" class="Calculate">Calculate</button>
+        </template>
+        <template id="Refinance">
+          <div class="Input_Field">
+            <span>Current Loan Amount:</span>
+            <input type="text" name="rL_A" id="rL_A" value="250000" class="textbox">
+          </div>
+          <br>
+          <div class="Input_Field">
+            <span>Interest Rate:</span>
+            <input type="text" name="rC_I_R" id="rC_I_R" value="2.5" class="textbox">
+            <span>%</span>
+          </div>
+          <br>
+          <div class="Input_Field">
+            <span>New Interest Rate:</span>
+            <input type="text" name="rNew_I_R" id="rNew_I_R" value="3" class="textbox">
+            <span>%</span>
+          </div>
+          <br>
+          <div class="Input_Field">
+            <span>New Term:</span>
+            <input type="text" name="rNew_Term" id=rNew_Term value="20" class="textbox">
+          </div>
+          <br>
+          <div class="Input_Field">
+            <span>New Loan Amount:</span>
+            <input type="text" name="rNew_L_A" id="rNew_L_A" value="250000" class="textbox">
+          </div>
+          <br>
+          <div class="Input_Field">
+            <span>Refinance Fee:</span>
+            <input type="text" name="rR_F" id="rR_F" value="5000" class="textbox">
+          </div>
+          <br>
+          <button type="button" id="R_Calculate" class="Calculate">Calculate</button>
+        </template>
+      </div>
+      <div class="rCalculator">
+        <template id="mOutput" class="output">
+          <div>
+            <canvas id="mortgageChart"></canvas>
+          </div>
+        </template>
+        <template id="lOutput" class="output">
+          <div>
+            <canvas id="loanChart"></canvas>
+          </div>
+        </template>
+        <template id="aOutput" class="output">
+          <div>
+            <canvas id="affordabilityChart"></canvas>
+          </div>
+        </template>
+        <template id="rOutput" class="output">
+          <div>
+            <canvas id="refinanceChart"></canvas>
+          </div>
+        </template>
+      </div>
+      <div class="Content">
+        <!--When a button is clicked it will change the HTML to have an output and a input field for the calculator-->
+        <div class="Calculator_options">
+          <button type="button" id="Mortgage_Calc" class="calcButton">Mortgage Calculator</button>
+          <button type="button" id="Loan_Calc" class="calcButton">Loan Calculator</button>
+          <button type="button" id="Affordability_Calc" class="calcButton">Affordability Calculator</button>
+          <button type="button" id="Refinance_Calc" class="calcButton">Refinance Calculator</button>
+        </div>
+        <!--This is where we put the calulator and the output of the calculator-->
+        <div id="ldiv">
+            <p>Please select a Calculator.</p>
+        </div>
+        <div id="rdiv">
+
+        </div>
+      </div>
+      <!--Handle aligning items that show up at the bottom of the page-->
+      <div class="Footer">
+        <div class="Footer_links">
+          <ul class="Footer_list">
+            <li class="list-format"><a href="../buypage/gridbuy.php">Buy</a></li>
+            <li class="list-format"><a href="../rent/rent.php">Rent</a></li>
+            <li class="list-format"><a href="../sellpage/sellpage.php">Sell</a></li>
+            <li class="list-format"><a href="../aboutus/aboutus.html">About us</a></li>
+            <li class="list-format"><a href="../contactus/contactus.html">Contact Us</a></li>
+            <li class="list-format"><a href="../agents/agentlist.php">Our Agents</a></li>
+            <li class="list-format"><a href="../calculators/calculators.html">Calculators</a></li>
+            <li class="list-format"><a href="../savedprops/savedprops.php">Saved Properties</a></li>
+            <!--In actual implementation these will link to the specific socials pages e.g. x.com/EAC-->
+            <li class="list-format"><a href="https://x.com" target="_blank">X</a></li>
+            <li class="list-format"><a href="https://facebook.com" target="_blank">Facebook</a></li>
+            <li class="list-format"><a href="../faq/faqpage.html">FAQ</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

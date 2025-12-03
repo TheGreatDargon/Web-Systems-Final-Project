@@ -1,0 +1,98 @@
+* {
+	margin: 0;
+	padding: 0;
+}
+
+.page {
+	display: grid;
+	grid-template-rows: auto 1fr auto;
+	grid-template-areas: 
+	"header"
+	"main"
+	"footer";
+	height: 100%;
+}
+/* ### Header Content ### */
+.header {
+	position: sticky;
+	top: 0;
+	display: flex;
+	justify-content: space-around;
+	align-items: center;
+	background-color: #397367;
+	color: aliceblue;
+	border: 1px solid black;
+    border-radius: .5em .5em 0 0;
+	width: 100%;
+	height: 10vh;
+	grid-area: header;
+}
+.options {
+	display: flex;
+}
+#Buy_button,
+#Sell_button,
+#Rent_button,
+#Calculator_button,
+#Saved_Properties_button,
+#Agents_button,
+#Sign_In_button,
+#Home_button {
+	border: 1px solid black;
+	background-color: #42858C;
+	border-radius: 5pt;
+	margin-left: 5pt;
+	color: aliceblue;
+	height: 50px;
+	width: 125px;
+	cursor: pointer;
+}
+.report {
+    margin-top: 10px;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	width: 85%;
+}
+/* ### End of Header Content ### */
+/* ### Main Content ### */
+.Content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+	background-color: #5da399;
+	width: 100%;
+	height: 70vh;
+	overflow: auto;
+	grid-area: main;
+}
+.Footer {
+	position: fixed;
+	bottom: 0;
+	background-color: #35393C;
+	color: aliceblue;
+	display: flex;
+	justify-content: flex-start;
+	align-items: flex-start;
+	width: 100%;
+	height: 20vh;
+	grid-area: footer;
+}
+.Footer_links {
+	display:flex;
+	flex-direction: row;
+	justify-content: space-around;
+	list-style: none;
+    border: 1px solid gray;
+	height: 100vh;
+	width: 100vw;
+	font-size: large;
+}
+
+.list-format{
+	padding: 5pt;
+	text-align: left;
+	list-style-type: none;
+}

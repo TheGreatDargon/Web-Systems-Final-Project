@@ -1,0 +1,88 @@
+/* Ensure that the parent container takes up full height and handles overflow */
+.Saved_Properties_cards {
+    display: flex;
+    justify-content: center; /* Horizontally center the cards */
+    align-items: flex-start; /* Align items at the top vertically */
+    height: 85vh; /* Set the height to 85% of the viewport */
+    padding: 20px; /* Optional: Add padding around the content */
+    box-sizing: border-box; /* Ensure padding doesn't affect width/height calculations */
+    width: 100%; /* Ensure it doesn't overflow horizontally */
+    overflow-y: auto; /* Allow scrolling when there are too many cards */
+    scrollbar-width: none; /* Set a thinner scrollbar */
+}
+
+/* Style the card list using grid layout */
+.card_list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); /* Flexible columns */
+    gap: 20px; /* Space between cards */
+    list-style-type: none; /* Remove default list style */
+    margin: 0; /* Remove default margin */
+    padding: 0; /* Remove default padding */
+    justify-items: center; /* Center cards horizontally within the grid */
+    width: 100%; /* Ensure it takes full width of the parent */
+    max-height: 100%; /* Ensure the card list doesn't overflow vertically */
+}
+
+/* Individual card styling */
+.card {
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Add shadow for depth */
+    width: 100%; /* Ensure card spans the full width of its container */
+    overflow: hidden;
+    transition: box-shadow 0.3s ease; /* Smooth transition for hover effect */
+}
+
+/* Card image styling */
+.card img {
+    width: 100%; /* Ensure image takes up full width of the card */
+    height: auto; /* Maintain aspect ratio */
+}
+
+/* Card content container */
+.container {
+    padding: 15px;
+}
+
+/* Card description styling */
+.card-description {
+    display: flex;
+    list-style-type: circle; /* Remove default list style */
+    padding: 0;
+    margin: 10px 0;
+    flex-wrap: wrap; /* Allow items to wrap when there is not enough space */
+}
+
+.card-description li:first-child {
+    list-style-type: none; /* Remove list style for the first item */
+    margin-left: 0; /* Optional: Remove the left margin if needed */
+}
+
+.card-description li {
+    margin-left: 15px;
+    margin-right: 15px;
+}
+
+/* Remove the left margin for the first list item */
+.card-description li:first-child {
+    margin-left: 0;
+}
+
+/* Heading inside card */
+.card h3 {
+    margin: 10px 0;
+    font-size: 1.5em;
+    color: #333;
+}
+
+/* Card paragraph styling */
+.card p {
+    font-size: 1em;
+    color: #555;
+}
+
+/* Optional: Styling for the card when hovering */
+.card:hover {
+    box-shadow: 0 8px 12px rgba(0, 0, 0, 0.15); /* Larger shadow on hover */
+}

@@ -1,0 +1,14 @@
+.Content {
+	grid-area: main;
+  	display: flex;
+    flex-direction: column;
+  	justify-content: center;
+  	align-items: center;
+  	background-color: #5da399;
+  	min-height: 0;
+  	overflow: visible;
+}
+.report {
+    margin-left: 30px;
+    margin-right: 30px;
+}

@@ -1,0 +1,141 @@
+/*Content CSS*/
+.Content {
+	grid-area: main;
+  	display: flex;
+	justify-content: center;
+  	align-items: center;
+  	background-color: #5da399;
+  	min-height: 0;
+	height: auto;
+  	overflow: visible;
+}
+/*Child of Content*/
+.Calculator_options {
+	background-color: #5da399;
+	display: flex;
+	flex-direction: column;
+	margin-left: 50px;
+}
+#ldiv {
+	font-family: Verdana, Geneva, sans-serif;
+	text-shadow: 0px 0px 0px rgba(28,110,164,0.49);
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	flex-direction: column;
+	margin-left: 50px;
+	background-color: #35393C;
+	color: aliceblue;
+	border: 3px outset black;
+	height: 500px;
+	width: 400px;
+}
+#rdiv {
+	font-family: Verdana, Geneva, sans-serif;
+	text-shadow: 0px 0px 0px rgba(28,110,164,0.49);
+	display: flex;
+	flex-direction: column-reverse;
+	justify-content: center;
+	margin-left: 50px;
+	background-color: #35393C;
+	color: aliceblue;
+	border: 3px outset black;
+	height: 500px;
+	width: 400px;
+}
+.Input_Field {
+	display: flex;
+	flex-direction: row;
+	height: 7%;
+	width: 70%;
+}
+.textbox {
+	border: 2px solid black;
+	width: 100%;
+	margin-left: 10px;
+	background-color: #42858C;
+	color: aliceblue;
+	border-radius: 5pt;
+	font-size: 16pt;
+}
+.Calculate {
+	width: 50%;
+}
+/*Children of Calculator_options*/
+.calcButton {
+	border: 1px solid black;
+	transition: 0.3s;
+	border-radius: 5px;
+	background-color: #42858C;
+	color: aliceblue;
+	height: 50px;
+	width: 200px;
+	margin-top: 5px;
+	cursor: pointer;
+}
+.calcButton:Hover {
+	background-color: #2b6f6f;
+}
+/* ### General Media Queries ### */
+
+/* Small Screens (e.g., mobile phones in portrait mode) */
+@media (max-width: 641px) {
+	.Calculator_options {
+		margin-left: 2%; 
+	}
+    #ldiv, #rdiv {
+        width: 40%; /* Reduce width of the divs */
+        height: 400px; /* Reduce height */
+        margin-left: 3%; /* Center the divs */
+        font-size: 14px; /* Reduce font size */
+    }
+
+    .Input_Field {
+        width: 100%; /* Make the input fields take up the full width */
+        font-size: 14px; /* Smaller font size for input fields */
+    }
+
+    .textbox {
+        width: 100%; /* Full width for textboxes */
+        font-size: 14px; /* Smaller font size */
+    }
+
+    .calcButton {
+        width: 100%; /* Make the calculator buttons take up full width */
+        font-size: 14px; /* Adjust font size */
+        height: 40px; /* Slightly smaller button height */
+		width: 100px;
+    }
+}
+
+/* Medium Screens (e.g., tablets and mobile phones in landscape mode) */
+@media (min-width: 642px) and (max-width: 1008px) {
+	.Calculator_options {
+		margin-left: 2%; 
+	}
+    #ldiv, #rdiv {
+        width: 30%; /* Reduce width but not as much as small screens */
+        height: 450px; /* Adjust height */
+        margin-left: 2%; /* Center the divs */
+        font-size: 15px; /* Slightly smaller font size */
+    }
+
+    .Input_Field {
+        width: 90%; /* Slightly smaller input fields */
+        font-size: 15px; /* Adjust font size */
+    }
+
+    .textbox {
+        width: 100%; /* Ensure textboxes take up the full width */
+        font-size: 15px; /* Adjust font size */
+    }
+
+    .calcButton {
+        width: 90%; /* Buttons take up more width */
+        font-size: 15px; /* Adjust font size */
+        height: 45px; /* Slightly smaller button height */
+    }
+	.Content {
+		justify-content: center;
+	}
+}

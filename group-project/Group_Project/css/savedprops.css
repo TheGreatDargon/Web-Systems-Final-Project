@@ -1,0 +1,143 @@
+* {
+	margin: 0;
+	padding: 0;
+}
+
+.main{
+	grid-area: main;
+  	background-color: #5da399;
+  	min-height: 73vh;
+	height: auto;
+  	overflow: visible;
+	display: grid;
+	grid-template-columns: repeat(1, 1fr);
+	justify-content: space-evenly;
+  	justify-items: center;
+  	align-content: space-evenly;
+  	align-items: center;
+	gap: 15px;
+}
+
+.page {
+	display: grid;
+	grid-template-areas: 
+	"header"
+	"main"
+	"footer";
+	height: 100%;
+    width: 100%;
+    overflow-x: hidden;
+}
+
+/* Ensure that the parent container takes up full height and handles overflow */
+.Saved_Properties_cards {
+    display: grid;
+	min-height: 73;
+    grid-template-columns: repeat(3, 1fr); /* 3 equal columns */
+    justify-content: center; /* Horizontally center the cards */
+    align-items: start; /* Align items at the top vertically */
+    height: auto; /* Let the height adjust to the number of cards */
+    padding: 20px; /* Optional: Add padding around the content */
+    box-sizing: border-box; /* Ensure padding doesn't affect width/height calculations */
+    width: 100%; /* Ensure it dsoesn't overflow horizontally */
+    overflow-y: auto; /* Allow scrolling when there are too many cards */
+    scrollbar-width: thin; /* Set a thinner scrollbar */
+}
+
+/* Style the card list using grid layout */
+.card_list {
+    display: grid;
+	grid-area: main;
+    grid-template-columns: repeat(3, 1fr); /* 3 equal columns */
+    gap: 20px; /* Space between cards */
+    list-style-type: none; /* Remove default list style */
+    margin: 0; /* Remove default margin */
+    padding: 0; /* Remove default padding */
+    justify-items: center; /* Center cards horizontally within the grid */
+    width: 100%; /* Ensure it takes full width of the parent */
+    max-height: 100%; /* Ensure the card list doesn't overflow vertically */
+}
+
+/* Individual card styling */
+.card {
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Add shadow for depth */
+    width: 100%; /* Ensure card spans the full width of its container */
+    overflow: hidden;
+    transition: box-shadow 0.3s ease; /* Smooth transition for hover effect */
+}
+
+/* Card image styling */
+.card img {
+    width: 100%; /* Ensure image takes up full width of the card */
+    height: auto; /* Maintain aspect ratio */
+}
+
+/* Card content container */
+.container {
+    padding: 15px;
+}
+
+/* Card description styling */
+.card-description {
+    display: flex;
+    list-style-type: none; /* Remove default list style */
+    padding: 0;
+    margin: 10px 0;
+    flex-wrap: wrap; /* Allow items to wrap when there is not enough space */
+}
+
+.card-description li {
+    margin-left: 15px;
+    margin-right: 15px;
+}
+
+/* Remove the left margin for the first list item */
+.card-description li:first-child {
+    margin-left: 0;
+}
+
+/* Heading inside card */
+.card h3 {
+    margin: 10px 0;
+    font-size: 1.5em;
+    color: #333;
+}
+
+/* Card paragraph styling */
+.card p {
+    font-size: 1em;
+    color: #555;
+}
+
+/* Optional: Styling for the card when hovering */
+.card:hover {
+    box-shadow: 0 8px 12px rgba(0, 0, 0, 0.15); /* Larger shadow on hover */
+}
+
+.delete-btn {
+    background-color: red;
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.delete-btn:hover {
+    background-color: darkred;
+}
+
+/* Media query for smaller screens */
+@media (max-width: 1200px) {
+    .Saved_Properties_cards {
+        grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); /* Adjust columns for smaller screens */
+    }
+}
+
+@media (max-width: 1008px)  {
+    .main{
+        min-height: 75vh;
+    }
+}
